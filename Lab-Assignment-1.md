@@ -5,6 +5,7 @@
 ## Team Members
 
 Khushbu Kolhe - 9 
+
 Shreyaa Sridhar - 21
 
 ## Objective 
@@ -31,12 +32,17 @@ reduceByKey() -  Merges the values for each key using an associative and commuta
 
 filter() - Return a new RDD containing only the elements that satisfy a predicate.
 
+saveAsTextFile() - save and return the text file in the file path directory
+
+collect() - This collects and returns the elements of the dataset as an array back to the driver program.
+
+
 
 ## Steps Involved
 
-1 ) Transformation Action : The transformations written for this assignment will to find the count of users who have rated more than 25 items from input file  u.data. 
+###1 ) Transformation Action : The transformations written for this assignment will to find the count of users who have rated more than 25 items from input file  u.data. 
 
-Transformation  1:
+Transformation 1: 
 _**val lineLengths = lines.map(line => line.split("\t")).map(k=>(k(0),1)).reduceByKey(_+_)**_
 
 This splits each line  based on their tab spacing and an array is formed.
@@ -44,12 +50,15 @@ From the array formed the first element ("UserId") is taken and is assigned 1.
 The reduceByKey functions finally counts the element k(0) and a reduced array of k(0) and its count is formed.
 
 
-Transformation  2:
+Transformation  2: 
 _**val filterkey= lineLengths.filter(_._2 > 25 )**_
 
 Here from the reduced array the filter is applied for count greater than 25 
 
-2 )Actions: This will save the output in a text file and will also collect the output
+
+
+
+###2 )Actions: This will save the output in a text file and will also collect the output
 
 Action 1:
 _**lineLengths.saveAsTextFile("Output")**_
@@ -61,7 +70,10 @@ _**val collect=lineLengths.collect()**_
 
 This collects and returns the elements of the dataset as an array back to the driver program.
 
-Screen Shots : 
+
+
+
+###Screen Shots : 
 
 Code Running Successfully
 
