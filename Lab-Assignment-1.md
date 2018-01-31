@@ -40,7 +40,7 @@ collect() - This collects and returns the elements of the dataset as an array ba
 
 ## Steps Involved
 
-###1 ) Transformation Action : The transformations written for this assignment will to find the count of users who have rated more than 25 items from input file  u.data. 
+### 1 ) Transformation Action : The transformations written for this assignment will to find the count of users who have rated more than 25 items from input file  u.data. 
 
 Transformation 1: 
 _**val lineLengths = lines.map(line => line.split("\t")).map(k=>(k(0),1)).reduceByKey(_+_)**_
@@ -51,6 +51,7 @@ The reduceByKey functions finally counts the element k(0) and a reduced array of
 
 
 Transformation  2: 
+_**val collect=lineLengths.collect()**_
 _**val filterkey= lineLengths.filter(_._2 > 25 )**_
 
 Here from the reduced array the filter is applied for count greater than 25 
@@ -58,7 +59,7 @@ Here from the reduced array the filter is applied for count greater than 25
 
 
 
-###2 )Actions: This will save the output in a text file and will also collect the output
+### 2 )Actions: This will save the output in a text file and will also collect the output
 
 Action 1:
 _**lineLengths.saveAsTextFile("Output")**_
@@ -73,7 +74,7 @@ This collects and returns the elements of the dataset as an array back to the dr
 
 
 
-###Screen Shots : 
+### Screen Shots : 
 
 Code Running Successfully
 
