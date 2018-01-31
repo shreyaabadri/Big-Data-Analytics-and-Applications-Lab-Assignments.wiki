@@ -36,25 +36,29 @@ filter() - Return a new RDD containing only the elements that satisfy a predicat
 
 1 ) Transformation Action : The transformations written for this assignment will to find the count of users who have rated more than 25 items from input file  u.data. 
 
-###Transformation  1:
+Transformation  1:
 _**val lineLengths = lines.map(line => line.split("\t")).map(k=>(k(0),1)).reduceByKey(_+_)**_
+
 This splits each line  based on their tab spacing and an array is formed.
 From the array formed the first element ("UserId") is taken and is assigned 1. 
 The reduceByKey functions finally counts the element k(0) and a reduced array of k(0) and its count is formed.
 
 
-###Transformation  2:
+Transformation  2:
 _**val filterkey= lineLengths.filter(_._2 > 25 )**_
+
 Here from the reduced array the filter is applied for count greater than 25 
 
 2 )Actions: This will save the output in a text file and will also collect the output
 
-### Action 1:
+Action 1:
 _**lineLengths.saveAsTextFile("Output")**_
+
 This saves the elements of the data set as a text file in a filepath directory
 
-### Action 2:
+Action 2:
 _**val collect=lineLengths.collect()**_
+
 This collects and returns the elements of the dataset as an array back to the driver program.
 
 Screen Shots : 
@@ -75,6 +79,7 @@ OutputFile 2
 ## Contribution 
 
 Khushbu Kolhe (9) - 50%
+
 Shreyaa Sridhar (21) - 50 %
 
 ## References 
