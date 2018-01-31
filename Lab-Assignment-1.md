@@ -43,7 +43,7 @@ collect() - This collects and returns the elements of the dataset as an array ba
 ### 1 ) Transformation Action : The transformations written for this assignment will to find the count of users who have rated more than 25 items from input file  u.data. 
 
 Transformation 1:
-_** val lineLengths = lines.map(line => line.split("\t")).map(k=>(k(0),1)).reduceByKey(_+_) **_
+**_ val lineLengths = lines.map(line => line.split("\t")).map(k=>(k(0),1)).reduceByKey(_+_)_** 
  
 This splits each line  based on their tab spacing and an array is formed.
 From the array formed the first element ("UserId") is taken and is assigned 1. 
@@ -51,7 +51,7 @@ The reduceByKey functions finally counts the element k(0) and a reduced array of
 
 
 Transformation  2: 
-_** val filterkey= lineLengths.filter(_._2 > 25 ) **_
+**_val filterkey= lineLengths.filter(_._2 > 25 )_**
 
 Here from the reduced array the filter is applied for count greater than 25 
 
