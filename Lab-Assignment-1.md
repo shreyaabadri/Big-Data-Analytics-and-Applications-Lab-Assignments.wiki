@@ -78,15 +78,15 @@ This collects and returns the elements of the dataset as an array back to the dr
 
 Code Running Successfully
 
-![image1](https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Destination/CodeRanSuccessfully.png)
+![image1](https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Documentation/CodeRanSuccessfully.png)
 
 OutputFile 1
 
-![image1](https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Destination/OutputFilePart1.png)
+![image1](https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Documentation/OutputFilePart1.png)
 
 OutputFile 2
 
-![image1](https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Destination/OutputFilePart2.png)
+![image1](https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Documentation/OutputFilePart2.png)
 
 
 ## Configuration 
