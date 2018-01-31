@@ -88,6 +88,13 @@ OutputFile 2
 ![image1](https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Destination/OutputFilePart2.png)
 
 
+## Configuration 
+
+* Intellij IDE 
+
+* Apache Spark( we have used the spark 2.2.1 version )
+
+
 ## Contribution 
 
 Khushbu Kolhe (9) - 50%
@@ -95,3 +102,9 @@ Khushbu Kolhe (9) - 50%
 Shreyaa Sridhar (21) - 50 %
 
 ## References 
+
+https://spark.apache.org/docs/2.2.0/rdd-programming-guide.html#basics
+
+http://backtobazics.com/big-data/spark/apache-spark-filter-example/
+
+http://backtobazics.com/big-data/spark/apache-spark-reducebykey-example/
