@@ -13,6 +13,7 @@ Shreyaa Sridhar - 21
 ### 1) Write Spark Transformations and Actions to find the users who have rated more than 25 items from an file which contains 100000 movie ratings by 943 users on 1682 items. 
 
 Input : u.data file from the movielens dataset.
+
 Output: List of (userid of the user who has rated more than 25 items, Number of items that he has rated)
 
 ### 2) Create a Github Account
