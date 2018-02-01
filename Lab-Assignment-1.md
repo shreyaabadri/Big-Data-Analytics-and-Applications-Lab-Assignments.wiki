@@ -40,7 +40,7 @@ Output: List of (userid of the user who has rated more than 25 items, Number of 
 
 **1. Spark program**
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB1/Documentation/CodeBeforeRunning.png">
 
 Spark libraries are imported and spark is initialized.
 
