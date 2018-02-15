@@ -59,17 +59,13 @@ Decision tree learning uses a decision tree (as a predictive model) to go from o
 
 ## Steps Involved
 
-### Video Annotation
+### VIDEO ANNOTATION
 
 1. Spark libraries are imported and spark is initialized.
 
 2. Here we are analyzing video using Clarifai API and the video is split into keyframes and mainframes based on distinct frames. 
 
 3. Code ran successfully and output was generated.
-
-**Source Code**
-
-
 
 **KeyFrames and MainFrames generated**
 
@@ -93,7 +89,7 @@ Clarifai API has detected these based on the image.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image7.png">
 
-### Random Forest Model
+### RANDOM FOREST MODEL
 
 1. Spark libraries are imported and spark is initialized.
 
@@ -127,7 +123,7 @@ Code ran successfully and outputs were generated. Also the model was saved.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/Random.png">
 
-### Naive Bayes Model
+### NAIVE BAYES MODEL
 
 1. Spark libraries are imported and spark is initialized.
 
@@ -155,7 +151,7 @@ Code ran successfully and outputs were generated. Also the model was saved.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/Naive.png">
 
-### Decision Tree Model
+### DECISION TREE MODEL
 
 
 1. Spark libraries are imported and spark is initialized.
@@ -210,4 +206,10 @@ Khushbu Kolhe (9) - 50%
 
 ## References 
 
+https://www.clarifai.com/developer/
 
+https://spark.apache.org/docs/1.5.1/mllib-naive-bayes.html
+
+https://spark.apache.org/docs/1.5.1/mllib-decision-tree.html
+
+http://openimaj.org/
