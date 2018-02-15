@@ -184,6 +184,9 @@ Code ran successfully and outputs were generated. Also the model was saved.
 
 The accuracy of Random Forest , Naive Bayes and Decision Tree Models with respect to 9 classes considered are 
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/summary.JPG">
+
+Based on our dataset we have received low accuracy for all models. But on comparing the values based on our data, Decision Tree model is the best model based on the accuracy. Naive Bayes seems to be the lowest accuracy model based on the dataset for 9 classes taken.
 
 ## Configuration 
 
