@@ -180,6 +180,11 @@ Code ran successfully and outputs were generated. Also the model was saved.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/Decision.png">
 
+## Summary
+
+The accuracy of Random Forest , Naive Bayes and Decision Tree Models with respect to 9 classes considered are 
+
+
 ## Configuration 
 
 * Intellij IDE 
