@@ -56,7 +56,9 @@ Decision tree learning uses a decision tree (as a predictive model) to go from o
 
 ## Steps Involved
 
+### Random Forest Model
 
+1. Spark is initialized and 
 
 ## Configuration 
 
