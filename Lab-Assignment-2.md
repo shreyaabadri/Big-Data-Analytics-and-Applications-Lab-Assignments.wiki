@@ -59,9 +59,130 @@ Decision tree learning uses a decision tree (as a predictive model) to go from o
 
 ## Steps Involved
 
+### Video Annotation
+
+1. Spark libraries are imported and spark is initialized.
+
+2. Here we are analyzing video using Clarifai API and the video is split into keyframes and mainframes based on distinct frames. 
+
+3. Code ran successfully and output was generated.
+
+**Source Code**
+
+
+
+**KeyFrames and MainFrames generated**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/outputForkeyframedetection.png">
+
+**Output generated**
+
+Clarifai API has detected these based on the image.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image1.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image2.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image3.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image4.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image5.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image6.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Video%20Annotation/image7.png">
+
 ### Random Forest Model
 
-1. Spark is initialized and 
+1. Spark libraries are imported and spark is initialized.
+
+2. We have collected the input from **Food 101 dataset** .
+
+3. Split data into training (70%) and test (30%) and Random forest function is applied.
+
+4. Random forest Model is built and confusion matrix is obtained.
+
+5. Accuracy of Random Forest Model is calculated. 
+
+**Source Code**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/random1.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/random2.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/random3.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/random4.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/random5.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/random6.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/random7.png">
+
+**Random Forest Model generated**
+
+Code ran successfully and outputs were generated. Also the model was saved. 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/Random.png">
+
+### Naive Bayes Model
+
+1. Spark libraries are imported and spark is initialized.
+
+2. We have collected the input from **Food 101 dataset** .
+
+3. Split data into training (70%) and test (30%) and Random forest function is applied.
+
+4. Naive Bayes Model is built and confusion matrix is obtained.
+
+5. Accuracy of Naive Bayes Model is calculated. 
+
+**Source Code**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/naive1.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/naive2.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/naive3.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/naive4.png">
+
+**Naive Bayes Model generated**
+
+Code ran successfully and outputs were generated. Also the model was saved. 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/Naive.png">
+
+### Decision Tree Model
+
+
+1. Spark libraries are imported and spark is initialized.
+
+2. We have collected the input from **Food 101 dataset** .
+
+3. Split data into training (70%) and test (30%) and Random forest function is applied.
+
+4. Decision Tree Model is built and confusion matrix is obtained.
+
+5. Accuracy of Decision Tree Model is calculated. 
+
+**Source Code**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/decision1.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/decision2.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/decision3.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/decision4.png">
+
+**Decision Tree Model generated**
+
+Code ran successfully and outputs were generated. Also the model was saved. 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/Image%20Classification/Decision.png">
 
 ## Configuration 
 
