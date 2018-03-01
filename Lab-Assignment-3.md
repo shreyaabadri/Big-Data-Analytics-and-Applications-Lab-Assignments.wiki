@@ -86,6 +86,8 @@ Accuracy of a model is given by how often is the classifier correct. Formula Use
 
 ## Steps Involved
 
+### 1. Image Classification / Object Detection using Spark Program
+
 In this assignment, we have considered three class - **"Tacos, Chalopas, Waffle"** , related to our project ( which is about Food recognition ). 
 
 First we ran the ObjectDetection.java code to detect the objects from the video and extract the features. 
@@ -126,9 +128,13 @@ Then the Naive Bayes Model is run and confusion matrix and accuracy was generate
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB3/Documentation/Spark/NaiveBayesConfusionMatrix.png">
 
-## Summary
+### Summary
 
 
+
+### Android Application for Image Classification / Object Detection using Clarifai API
+
+### Android Application for Image Classification / Object Detection using Spark API
 
 ## Configuration 
 
@@ -142,13 +148,15 @@ Then the Naive Bayes Model is run and confusion matrix and accuracy was generate
 
 ### Image Classification / Object Detection using Spark Program
 
-
+https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB3/Source%20Code/Spark
 
 
 ### Image Classification / Object Detection using Clarifai API - Android Application
 
+https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB3/Source%20Code/ClarifaiAPI
 
 ### Image Classification / Object Detection using Spark API - Android Application
+
 
 ## Contribution 
 
