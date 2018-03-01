@@ -1,12 +1,13 @@
 # BIG DATA ANALYTICS AND APPLICATIONS
 
-## LAB ASSIGNMENT #2
+## LAB ASSIGNMENT #3
 
 ## Team Members
 
 Shreyaa Sridhar - 21
 
 Khushbu Kolhe - 9 
+
 
 ## Objective 
 
@@ -140,14 +141,20 @@ Based on our dataset, we have received an accuracy of 66% for Naive Bayes Model 
 ### Android Application for Image Classification / Object Detection using Clarifai API
 
 Here I have developed an android application, which predicts the image using Clarifai API. 
+![IMG1](https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB3/Source%20Code/ObjectDetectionAndClarificationUsingClarify/Documentation/PredictionFirstPage.png)
 
+Select images from gallery
 
+![IMG1](https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB3/Source%20Code/ObjectDetectionAndClarificationUsingClarify/Documentation/SelectedImage.png)
 
-**Source Code for Clarifai Client connection**
+Image selected for prediction
 
-**Screenshots of Clarifai prediction**
+![IMG1](https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB3/Source%20Code/ObjectDetectionAndClarificationUsingClarify/Documentation/PredictionFirstPage.png)
 
-### Android Application for Image Classification / Object Detection using Spark API
+Predictions done using clarify
+
+![IMG1](https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB3/Source%20Code/ObjectDetectionAndClarificationUsingClarify/Documentation/PredictedImage.png)
+
 
 ## Configuration 
 
@@ -161,20 +168,21 @@ Here I have developed an android application, which predicts the image using Cla
 
 ### Image Classification / Object Detection using Spark Program
 
+https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB3/Source%20Code/Spark
 
 
 ### Image Classification / Object Detection using Clarifai API - Android Application
 
+https://github.com/khushbukolhe/BigDataAnalytics_Assignments/tree/master/LAB3/Source%20Code/ObjectDetectionAndClarificationUsingClarify/Source
 
 ### Image Classification / Object Detection using Spark API - Android Application
 
 
 ## Contribution 
 
-Shreyaa Sridhar (21) - 50 %
-
 Khushbu Kolhe (9) - 50%
 
+Shreyaa Sridhar (21) - 50 %
 
 ## References 
 
@@ -182,7 +190,7 @@ https://www.clarifai.com/developer/
 
 https://spark.apache.org/docs/1.5.1/mllib-naive-bayes.html
 
-hhtps://spark.apache.org/docs/1.5.1/mllib-random-forest.html
+https://spark.apache.org/docs/1.5.1/mllib-ensembles.html
 
 https://spark.apache.org/docs/1.5.1/mllib-decision-tree.html
 
