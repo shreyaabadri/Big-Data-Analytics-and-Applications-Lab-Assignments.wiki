@@ -159,12 +159,10 @@ Here I have developed an android application, which predicts the image using Cla
 
 ### Image Classification / Object Detection using Spark Program
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB3/Source%20Code/Spark
 
 
 ### Image Classification / Object Detection using Clarifai API - Android Application
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB3/Source%20Code/ClarifaiAPI
 
 ### Image Classification / Object Detection using Spark API - Android Application
 
