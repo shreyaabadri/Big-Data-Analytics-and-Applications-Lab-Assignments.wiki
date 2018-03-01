@@ -65,6 +65,45 @@ Decision tree learning uses a decision tree (as a predictive model) to go from o
 
 ## Steps Involved
 
+In this assignment, we have considered three class - **"Tacos, Chalopas, Waffle"** , related to our project ( which is about Food recognition ). 
+
+First we ran the ObjectDetection.java code to detect the objects from the video and extract the features. 
+
+Code ran successfully and output Features.txt was generated.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/ObjectDetection.java.png">
+
+**Features.txt** 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/featuresGenerated.png">
+
+Then, to extract features we are using the keyframes generated from previous assignment. 
+
+Code ran successfully and features for each type of food was generated ( Tacos.txt, Chalopas.txt, Waffle.txt )
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/ObjectFeatureExtraction.png">
+
+Now for Image Classification, we have used the features.txt , tacos.txt, chalopas.txt and waffle.txt to classify image.
+
+For testFeatures.txt , we have combined the values generated in Tacos.txt, Chalopas.txt and Waffle.txt.
+
+**TestFeatures.txt**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/TextFeaturesGenerated.png">
+
+Train data is considered as Features.txt and test data as testFeatures.txt.
+
+Now the decision tree model is run and confusion matrix and accuracy was generated based on our model.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/DesicionTreeConfusionMatrix.png">
+
+Then the Random Forest Model is run and confusion matrix and accuracy was generated based on our model.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/RandomForestConfusionMatrix.png">
+
+Then the Naive Bayes Model is run and confusion matrix and accuracy was generated based on our model.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB3/Documentation/Spark/NaiveBayesConfusionMatrix.png">
 
 ## Summary
 
