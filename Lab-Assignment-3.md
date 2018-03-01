@@ -62,6 +62,27 @@ Decision tree learning uses a decision tree (as a predictive model) to go from o
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/decisiontree2.JPG">
 
+### Confusion Matrix
+
+A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known. The confusion matrix itself is relatively simple to understand, but the related terminology can be confusing.
+
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png )
+
+True Positive (TP) - Action is positive and prediction is also positive
+
+True Negative (TN) - Action is negative and prediction is also negative
+
+False Positive (FP) - Action is negative but prediction is positive
+
+False Negative (FN) - Action is positive but prediction is negative
+ 
+
+### Accuracy 
+
+Accuracy of a model is given by how often is the classifier correct. Formula Used to calculate the accuracy of a model is 
+
+**Accuracy = (TP+TN)/total**
+
 
 ## Steps Involved
 
