@@ -130,9 +130,15 @@ Then the Naive Bayes Model is run and confusion matrix and accuracy was generate
 
 ### Summary
 
+Based on our dataset, we have received an accuracy of 66% for Naive Bayes Model and 33% for Random Forest and Decision Tree Model. On comparing the accuracy of each model, Naive Bayes is the best suite for our dataset.
 
 
 ### Android Application for Image Classification / Object Detection using Clarifai API
+
+Here I have developed an android application, which predicts the image using Clarifai API. 
+
+**Source Code for Clarifai Client connection**
+
 
 ### Android Application for Image Classification / Object Detection using Spark API
 
