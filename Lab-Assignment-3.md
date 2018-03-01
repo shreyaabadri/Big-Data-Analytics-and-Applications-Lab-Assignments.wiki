@@ -116,6 +116,10 @@ For testFeatures.txt , we have combined the values generated in Tacos.txt, Chalo
 
 Train data is considered as Features.txt and test data as testFeatures.txt.
 
+Fuzzy Logic used for classification and prediction for each of the model.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB3/Documentation/Spark/Fuzzy%20logic.png">
+
 Now the decision tree model is run and confusion matrix and accuracy was generated based on our model.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/DesicionTreeConfusionMatrix.png">
