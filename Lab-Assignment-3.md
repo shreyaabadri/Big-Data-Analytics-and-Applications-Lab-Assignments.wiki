@@ -139,6 +139,7 @@ Here I have developed an android application, which predicts the image using Cla
 
 **Source Code for Clarifai Client connection**
 
+**Screenshots of Clarifai prediction**
 
 ### Android Application for Image Classification / Object Detection using Spark API
 
@@ -177,6 +178,10 @@ https://www.clarifai.com/developer/
 
 https://spark.apache.org/docs/1.5.1/mllib-naive-bayes.html
 
+hhtps://spark.apache.org/docs/1.5.1/mllib-random-forest.html
+
 https://spark.apache.org/docs/1.5.1/mllib-decision-tree.html
+
+https://github.com/Clarifai/clarifai-android-starter
 
 http://openimaj.org/
