@@ -92,6 +92,8 @@ Now we use the trained model to test the accuracy of model.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/mnist_test.png">
 
+**Accuracy of our model is 36.66%**
+
 Launch the tensorboard to view the different Visualizations.
 
 **tensorboard --logdir=train**
