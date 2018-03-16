@@ -26,6 +26,29 @@ To write a TensorFlow program for the following Task.
  
 
 
+
+### Tensorflow
+
+TensorFlow is an open source software library for numerical computation using data flow graphs. Nodes in the graph represent mathematical operations, while the graph edges represent the multidimensional data arrays (tensors) communicated between them. The flexible architecture allows you to deploy computation to one or more CPUs or GPUs in a desktop, server, or mobile device with a single API. TensorFlow was originally developed by researchers and engineers working on the Google Brain Team within Google's Machine Intelligence research organization for the purposes of conducting machine learning and deep neural networks research, but the system is general enough to be applicable in a wide variety of other domains as well.
+
+### MNIST Classification
+
+MNIST is a simple computer vision dataset. It consists of images of handwritten digits like these:
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/5041.JPG">
+
+It also includes labels for each image, telling us which digit it is. For example, the labels for the above images are 5, 0, 4, and 1.
+
+The MNIST data is hosted on Yann LeCun's website. If you are copying and pasting in the code from this tutorial, start here with these two lines of code which will download and read in the data automatically:
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/code.JPG">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/image.JPG">
+
+Each image in MNIST has a corresponding label, a number between 0 and 9 representing the digit drawn in the image.
+
+
+
 ## Steps Involved
 
 In this assignment we are using our project dataset, to do so we need to convert the images to mnist format.
@@ -140,6 +163,11 @@ Based on our project dataset, the Softmax Regression has better accuracy of 36.6
 
 ## Configuration 
 
+* PyCharm  
+
+* Tensorflow using Anaconda 3
+
+* Python 3.6
 
 
 
