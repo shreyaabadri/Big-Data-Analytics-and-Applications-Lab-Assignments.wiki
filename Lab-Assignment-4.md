@@ -11,6 +11,15 @@ Khushbu Kolhe - 9
 
 ## Objective 
 
+To write a TensorFlow program for the following Task. 
+
+1. Implement linear regression for your project dataset 
+
+2. Plot training cost using Matplotlib in python. 
+
+3. Implement SoftMax Classification for your project Dataset. Report accuracy
+
+4. Visualizations (Tensor Board): training and testing both.
 
 
 ## Features 
@@ -19,6 +28,106 @@ Khushbu Kolhe - 9
 
 ## Steps Involved
 
+In this assignment we are using our project dataset, to do so we need to convert the images to mnist format.
+
+We refered this https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format to convert our images.
+
+First, we resize our images to 28X28 size format.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/resize-script.JPG">
+
+
+
+Now we run the **convert-images-to-mnist-format.py** and the mnist files are created successfully.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/jpgtomnist.png">
+
+We are using this Mnist files to train our model for both Linear Regression and Softmax Regression.
+
+### Linear Regression
+
+The MNIST_data generated was considered as input. Here we have used the following code to obtain accuracy for our linear regression model.
+
+<img src="
+
+<img src="
+
+<img src="
+
+Here we have set the Validation size to be 200 and Learning rate as 0.1.
+
+On running this code, the following output was generated.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/output.png">
+
+**Accuracy of our model is 31.66%**
+
+Graph shows the Training cost and Loss value 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/graph.png">
+
+### SoftMax Regression
+
+The MNIST_data generated was considered as input. 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/mnist_data.png">
+
+Here we have used the following code to obtain accuracy for our linear regression model.
+
+<img src="
+
+<img src="
+
+<img src="
+
+<img src="
+
+Here we have set the Validation size to be 100.
+
+First, we run the **mnist_train.py** to train our model.The code ran successfully and mnist_model was generated.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/mnist_train.png">
+
+Now we use the trained model to test the accuracy of model.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/mnist_test.png">
+
+Launch the tensorboard to view the different Visualizations.
+
+**tensorboard --logdir=train**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/tensorboard.JPG">
+
+### Tensorboard Visualizations generated 
+
+**Cross-entropy**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/crossentropy.png">
+
+
+**Graphs**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/graph.png">
+
+**Distributions**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/distributioncrosshist.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/distributionbias.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/distributionmaxweight.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/distributionweights.png">
+
+**Histograms**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/histogrambias.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/histogramcrosshist.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/histogrammaxweight.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/histogramweights.png">
 
 
 ## Configuration 
@@ -28,6 +137,13 @@ Khushbu Kolhe - 9
 
 ## Source Code
 
+### Linear Regression
+
+https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB4/Source%20Code/Linear%20Regression
+
+### Softmax Regression
+
+https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB4/Source%20Code/Softmax%20Regression
 
 
 
@@ -41,4 +157,4 @@ Khushbu Kolhe (9) - 50%
 
 ## References 
 
-
+http://www.xiaoliangbai.com/2017/02/01/tensorflow-applying-linear-regression-on-mnist-dataset
