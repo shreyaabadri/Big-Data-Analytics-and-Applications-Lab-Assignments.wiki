@@ -97,13 +97,20 @@ Here we have set the Validation size to be 200 and Learning rate as 0.1.
 
 On running this code, the following output was generated.
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/output.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/output.JPG">
 
-**Accuracy of our model is 31.66%**
+**Accuracy of our model is 24.6%**
 
 Graph shows the Training cost and Loss value 
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/graph.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/graph.JPG">
+
+The training cost for the first epoch is **2.15** whereas the training cost of last epoch is **0.73**. Even though there are few variations the model is good.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/output1.JPG">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/output2.JPG">
+
 
 ### SoftMax Regression
 
@@ -143,10 +150,14 @@ Launch the tensorboard to view the different Visualizations.
 
 **Cross-entropy**
 
+The cross entropy has decreased very slowly from approx. 2.10 in first epoch to approx. 1.60 in the 1000th epoch
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/crossentropy.png">
 
 
 **Graphs**
+
+The graph visualization helps to understand the complicated tensorflow computation.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/graph.png">
 
@@ -161,6 +172,8 @@ Launch the tensorboard to view the different Visualizations.
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/distributionweights.png">
 
 **Histograms**
+
+The histogram shows how the distribution of tensors like weight, bias, cross_entropy has changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/histogrambias.png">
 
