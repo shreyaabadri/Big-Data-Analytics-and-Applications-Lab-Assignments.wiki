@@ -48,11 +48,11 @@ We are using this Mnist files to train our model for both Linear Regression and 
 
 The MNIST_data generated was considered as input. Here we have used the following code to obtain accuracy for our linear regression model.
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/code1.JPG">
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/code2.JPG">
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Linear%20Regression/code3.JPG">
 
 Here we have set the Validation size to be 200 and Learning rate as 0.1.
 
@@ -74,13 +74,13 @@ The MNIST_data generated was considered as input.
 
 Here we have used the following code to obtain accuracy for our linear regression model.
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/code1.JPG">
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/code2.JPG">
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/code3.JPG">
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/code4.JPG">
 
 Here we have set the Validation size to be 100.
 
@@ -131,6 +131,12 @@ Launch the tensorboard to view the different Visualizations.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/Softmax%20Regression/histogramweights.png">
 
+## Compare Accuracy of Linear and Softmax Regression
+
+<img src="
+
+Based on our project dataset, the Softmax Regression has better accuracy of 36.66%
+
 
 ## Configuration 
 
@@ -160,3 +166,5 @@ Khushbu Kolhe (9) - 50%
 ## References 
 
 http://www.xiaoliangbai.com/2017/02/01/tensorflow-applying-linear-regression-on-mnist-dataset
+
+https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format
