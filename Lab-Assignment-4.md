@@ -57,12 +57,14 @@ Linear regression is a basic and commonly used type of predictive analysis.  The
 
 These regression estimates are used to explain the relationship between one dependent variable and one or more independent variables.  The simplest form of the regression equation with one dependent and one independent variable is defined by the formula y = c + b*x, where y = estimated dependent variable score, c = constant, b = regression coefficient, and x = score on the independent variable.
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB4/Documentation/Linear%20Regression">
 
 ### SoftMax Regression Model 
 
 Softmax regression is a generalized form of logistic regression which can be used in multi-class classification problems where the classes are mutually exclusive.The hand-written digit dataset used in this tutorial is a perfect example. 
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB4/Documentation/Softmax%20Regression">
+
 ## Steps Involved
 
 In this assignment we are using our project dataset, to do so we need to convert the images to mnist format.
@@ -170,7 +172,7 @@ Launch the tensorboard to view the different Visualizations.
 
 ## Compare Accuracy of Linear and Softmax Regression
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB4/Documentation/accuracy.JPG">
 
 Based on our project dataset, the Softmax Regression has better accuracy of 36.66%
 
