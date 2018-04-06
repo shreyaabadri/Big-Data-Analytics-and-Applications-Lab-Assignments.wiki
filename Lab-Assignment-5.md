@@ -120,6 +120,24 @@ The histogram shows how the distribution of tensors like weight, bias, cross_ent
 ### Task 2 : Inception Model for our project dataset
 
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/Screen%20Shot%202018-04-05%20at%201.32.10%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/Screen%20Shot%202018-04-05%20at%201.50.15%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/train/Screen%20Shot%202018-04-05%20at%201.51.40%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/train/Screen%20Shot%202018-04-05%20at%201.51.53%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/train/Screen%20Shot%202018-04-05%20at%201.53.08%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/validaion/Screen%20Shot%202018-04-05%20at%201.53.47%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/validaion/Screen%20Shot%202018-04-05%20at%201.53.36%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/validaion/Screen%20Shot%202018-04-05%20at%201.53.21%20PM.png">
+
+
+
 
 ### Task 3 : Flask Web Application for our project dataset
 
