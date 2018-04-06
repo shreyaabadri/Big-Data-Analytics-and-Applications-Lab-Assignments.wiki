@@ -57,6 +57,48 @@ In this assignment, we have considered 5 image categories of our project dataset
 
 ### Task 1 : CNN Model for our project dataset
 
+For this task we ran the following code with Adam Optimizer. Which gave better accuracy than other optimizers. 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.48.49%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.49.06%20PM.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.49.19%20PM.png">
+
+Accuracy of our model is **40.4%**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.48.28%20PM.png">
+
+Then to see how the model is we have launched tensorboard. For this we ran the following command inside data folder
+
+**tensorboard --logdir=logs**
+
+Then open the link generated to view the tensorboard.
+
+**Cross-Entropy**
+
+The cross entropy has decreased very slowly from approx. 5.00 in first epoch to approx. 0.30 in the 500th epoch.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.51.05%20PM.png">
+
+**Graph**
+
+The graph visualization helps to understand the complicated tensorflow computation.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.51.25%20PM.png">
+
+**Distributions**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.51.40%20PM.png">
+
+**Histogram**
+
+The histogram shows how the distribution of tensors like weight, bias, cross_entropy has changed over time.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.51.49%20PM.png">
+
+
+
 ### Task 2 : Inception Model for our project datset
 
 ### Task 3 : Flask Web Application for our project dataset
