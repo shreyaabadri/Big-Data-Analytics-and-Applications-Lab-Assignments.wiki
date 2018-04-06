@@ -52,12 +52,20 @@ In machine learning, a convolutional neural network (CNN, or ConvNet) is a type 
 
 The Adam optimization algorithm is an extension to stochastic gradient descent that has recently seen broader adoption for deep learning applications in computer vision and natural language processing.A learning rate is maintained for each network weight (parameter) and separately adapted as learning unfolds.
 
-### Inception Model
+
+### Inception-V3
+
+Inception-v3 is trained for the ImageNet Large Visual Recognition Challenge using the data from 2012. This is a standard task in computer vision, where models try to classify entire images into 1000 classes.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/inceptionV3.png">
 
 
+### GoogleNet Inception
 
+Inception layers are repeated many times, leading to a 22-layer deep model in the case of the GoogLeNet model.
+GoogLeNet architecture with nine inception modules is
 
-### Flask 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/googleNet.png">
 
 
 
@@ -109,7 +117,9 @@ The histogram shows how the distribution of tensors like weight, bias, cross_ent
 
 
 
-### Task 2 : Inception Model for our project datset
+### Task 2 : Inception Model for our project dataset
+
+
 
 ### Task 3 : Flask Web Application for our project dataset
 
