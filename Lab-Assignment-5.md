@@ -140,7 +140,13 @@ Accuracy of sushi is **90.3%**
 
 
 
-## Compare Accuracy of 
+## Compare Accuracy of CNN and Inception Model.
+
+
+
+## Accuracy of different objects predicted using Flask.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/accuracy%20flask.JPG">
 
 
 
