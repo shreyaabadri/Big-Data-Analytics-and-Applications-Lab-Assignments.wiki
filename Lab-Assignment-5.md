@@ -148,7 +148,7 @@ Our model has predicted the image very well with an accuracy of **96.05%** as do
 
 Then to see how the model is we have launched tensorboard. For this we ran the following command inside data folder
 
-**tensorboard --logdir=logs**
+**tensorboard --logdir=train**
 
 Then open the link generated to view the tensorboard.
 
