@@ -61,10 +61,26 @@ In this assignment, we have considered 5 image categories of our project dataset
 
 ### Task 3 : Flask Web Application for our project dataset
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/Retrain%20of%20CNN.png
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/code1.JPG
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/code2.JPG
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/data%20used.JPG
+For this task, we first need to use the output labels and graph generated from the Inception model when **retrain.py** 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/Retrain%20of%20CNN.png">
+
+We are using the following code to launch the application using Flask.
+ 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/code1.JPG">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/code2.JPG">
+
+The **Output_labels.txt** and **Output_graph.pb** are saved into data folder. This is the input for our application.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/data%20used.JPG">
+
+Output_labels.txt contains the following which is used for prediction.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/output_labels.JPG">
+
+
+
 https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/launch%20web%20page.png
 
 
@@ -80,7 +96,7 @@ https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignme
 https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/sushi%20prediction.png
 https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/sushi.JPG
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/output_labels.JPG
+
 https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/predictions%20generated.png
 
 
