@@ -75,29 +75,68 @@ The **Output_labels.txt** and **Output_graph.pb** are saved into data folder. Th
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/data%20used.JPG">
 
-Output_labels.txt contains the following which is used for prediction.
+**Output_labels.txt** contains the following which is used for prediction.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/output_labels.JPG">
 
+To run the Flask application we need to install few plugins - **Flask , Flask_Cors , gunicorn** 
+
+Then to run we use the following commands
+
+**set FLASK_APP=label_image.py**
+
+**flask run**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/flask%20run%20command.png">
+
+Now open the link in a browser.It opens in the **index.html**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/launch%20web%20page.png">
+
+### Predictions for 5 different food images
+
+**Prediction of Hotdogs**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/hotdogs%20prediction.png">
 
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/launch%20web%20page.png
+Accuracy of Hotdogs is **88.3%**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/hotdogs.JPG">
+
+**Prediction for donut**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/donut%20prediction.png">
+
+Accuracy of donut is **74.9%**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/donuts.JPG">
+
+**Prediction for Dumplings**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/dumplins%20prediction.png">
+
+Accuracy of dumplings is **79.6%**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/dumplins.JPG">
+
+**Prediction for french fries**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/french%20fries.png">
+
+Accuracy of french fries is **84.4%**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/frenchfries.JPG">
+
+**Prediction for sushi**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/sushi%20prediction.png">
+
+Accuracy of sushi is **90.3%**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/sushi.JPG">
 
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/donut%20prediction.png
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/donuts.JPG
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/dumplins%20prediction.png
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/dumplins.JPG
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/flask%20run%20command.png
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/french%20fries.png
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/frenchfries.JPG
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/hotdogs%20prediction.png
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/hotdogs.JPG
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/sushi%20prediction.png
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/sushi.JPG
-
-
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/predictions%20generated.png
 
 
 
