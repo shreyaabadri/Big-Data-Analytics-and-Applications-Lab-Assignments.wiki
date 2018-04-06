@@ -119,20 +119,82 @@ The histogram shows how the distribution of tensors like weight, bias, cross_ent
 
 ### Task 2 : Inception Model for our project dataset
 
+For this task, we first run the **retrain.py** to retrain the last layer of our inception model.
+
+**Code snippet**
+
+We are using the validation size as 100 to retrain the last layer.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/validation%20batch%20size.JPG">
+
+
+Output_labels.txt and Output_graph.pb along with retrain_logs from train and validation are generated.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/retrainOutput.png">
+
+Accuracy of our Inception model is **97.2%** .
+
+Then we use the following test image is used to test our model.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/testimage.jpg">
+
+Accuracy Score is generated for our test image when we ran **label_image.py** 
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/Screen%20Shot%202018-04-05%20at%201.32.10%20PM.png">
 
+Our model has predicted the image very well with an accuracy of **96.05%** as donut.
+
+Then to see how the model is we have launched tensorboard. For this we ran the following command inside data folder
+
+**tensorboard --logdir=logs**
+
+Then open the link generated to view the tensorboard.
+
+**Graph**
+
+The graph visualization helps to understand the complicated tensorflow computation.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/Screen%20Shot%202018-04-05%20at%201.50.15%20PM.png">
+
+
+### Train Logs
+
+**Accuracy and Cross-entropy**
+
+Accuracy of our train data increases and cross entropy decreases as it reaches 100th step.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/train/Screen%20Shot%202018-04-05%20at%201.51.40%20PM.png">
 
+**Final Training Ops**
+
+Train logs are generated for biases and weights summaries which shows max, min, mean and standard deviation change over time.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/train/Screen%20Shot%202018-04-05%20at%201.51.53%20PM.png">
+
+**Histogram**
+
+The histogram shows how the distribution of tensors like weight, bias and Wx+b has changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/train/Screen%20Shot%202018-04-05%20at%201.53.08%20PM.png">
 
+### Validation Logs
+
+**Accuracy and Cross-entropy**
+
+Accuracy of our test data increases and cross entropy decreases as it reaches 100th step.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/validaion/Screen%20Shot%202018-04-05%20at%201.53.47%20PM.png">
 
+**Final Training Ops**
+
+Train logs are generated for biases and weights summaries which shows max, min, mean and standard deviation change over time.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/validaion/Screen%20Shot%202018-04-05%20at%201.53.36%20PM.png">
+
+
+**Histogram**
+
+The histogram shows how the distribution of tensors like weight, bias and Wx+b has changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/validaion/Screen%20Shot%202018-04-05%20at%201.53.21%20PM.png">
 
@@ -222,6 +284,7 @@ Accuracy of sushi is **90.3%**
 
 ## Compare Accuracy of CNN and Inception Model.
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/accuracy%20compare.JPG">
 
 
 ## Accuracy of different objects predicted using Flask.
