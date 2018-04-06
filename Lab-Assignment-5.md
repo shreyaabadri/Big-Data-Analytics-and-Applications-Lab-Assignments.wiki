@@ -288,11 +288,13 @@ Accuracy of sushi is **90.3%**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/accuracy%20compare.JPG">
 
+On comparing the accuracy of our CNN model and Inception models, we find that our model has better accuracy for inception with **97.2%**
 
 ## Accuracy of different objects predicted using Flask.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Flask/accuracy%20flask.JPG">
 
+Looking at the predictions, we find that our model has predicted Sushi with an accuracy of **90.3%** .
 
 
 
@@ -329,5 +331,13 @@ Khushbu Kolhe (9) - 50%
 
 
 ## References 
+
+https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format
+
+https://www.tensorflow.org/tutorials/image_recognition
+
+https://www.tensorflow.org/tutorials/image_retraining
+
+https://becominghuman.ai/transfer-learning-retraining-inception-v3-for-custom-image-classification-2820f653c557
 
 
