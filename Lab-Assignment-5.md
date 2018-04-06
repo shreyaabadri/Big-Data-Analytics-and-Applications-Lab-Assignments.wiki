@@ -55,6 +55,12 @@ Each image in MNIST has a corresponding label, a number between 0 and 9 represen
 
 In this assignment, we have considered 5 image categories of our project dataset - **donut , dumplings, sushi, french fries and hotdogs.** 
 
+### Task 1 : CNN Model for our project dataset
+
+### Task 2 : Inception Model for our project datset
+
+### Task 3 : Flask Web Application for our project dataset
+
 
 
 ## Compare Accuracy of 
