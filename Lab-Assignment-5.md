@@ -142,6 +142,8 @@ Accuracy Score is generated for our test image when we ran **label_image.py**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/Screen%20Shot%202018-04-05%20at%201.32.10%20PM.png">
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/Inception/test%20image%20accuracy.JPG">
+
 Our model has predicted the image very well with an accuracy of **96.05%** as donut.
 
 Then to see how the model is we have launched tensorboard. For this we ran the following command inside data folder
